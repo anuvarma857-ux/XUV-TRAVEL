@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>XUV-TRAVEL</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <style>
+        .navbar-brand text-body-emphasis {
+            --bs-text-opacity: 1;
+            color: rgba(var(--bs-primary-rgb), var(--bs-text-opacity));
+        }
+
+        .container-sm {
+            height: 540px;
+            width: 720px;
+        }
+
+        .card2 img {
+            width: 1000px;
+            height: 300px;
+            margin-left: 250px;
+            margin-top: 20px;
+            border-radius: 50px;
+        }
+
+        .card-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+        }
+
+        .card-image {
+            width: 1000px;
+            height: 300px;
+            display: block;
+            border-radius: 10px;
+            margin-left: 250px;
+            margin-top: 20px;
+        }
+
+        .text-overlay {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            color: rgb(26, 5, 5);
+            /* background-color: rgba(0, 0,0, 0.5); */
+            padding: 15px;
+            border-radius: 5px;
+            margin-left: 250px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .body2 {
+            height: 100%;
+            /* background: linear-gradient(135deg, #11998e, #38ef7d); */
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            min-height: 100vh;
+
+        }
+
+
+
+        .login-card {
+            width: 100%;
+            max-width: 500px;
+            background: white;
+            border-radius: 50px;
+            justify-content: center;
+            text-align: center;
+            padding: 49px 35px;
+            box-shadow: 49px 49px 98px navajowhite,
+                -49px -49px 98px #64a8bd;
+
+
+        }
+
+        .login-card h1 {
+            font-size: 28px;
+            font-weight: 400;
+            letter-spacing: 8px;
+            word-spacing: 15px;
+        }
+
+        .input-group {
+            margin-top: 10px;
+            border-bottom: 2px solid black;
+            padding: 10px;
+            color: #555555;
+            display: flex;
+            position: relative;
+        }
+
+        .input-group i {
+            text-align: center;
+            padding: 19px;
+            margin-top: 2px;
+
+        }
+
+        .input-group2 {
+            margin-top: 6px;
+        }
+
+
+        .input-group input {
+            margin-left: 30px;
+            border: none;
+            padding: 10px;
+        }
+
+        .login-btn {
+            margin-top: 40px;
+            width: 200px;
+            height: 50px;
+            background: #000;
+            color: white;
+            text-align: center;
+            border: 2px solid black;
+            border-radius: 50px 50px;
+            cursor: pointer;
+        }
+
+        .footer-links {
+            margin-top: 20px;
+            display: flex;
+            gap: 120px;
+
+
+        }
+
+        .remember-me {
+            display: flex;
+            cursor: pointer;
+            font-weight: 400;
+            gap: 5px;
+            color: #7e7e7e;
+        }
+
+        .remember-me:hover {
+            color: skyblue;
+        }
+
+        .remember-me input:hover {
+            background: gray;
+        }
+
+        .forget-password {
+            text-decoration: none;
+            display: flex;
+            cursor: pointer;
+            font-size: 15px;
+            font-style: italic;
+            color: #7e7e7e;
+            transition: 0.5s;
+            margin-left: 55px;
+        }
+
+        .forget-password:hover {
+            color: orchid;
+            transform: translateY(-2px);
+        }
+
+        .sonu {
+            margin-left: 200px;
+            display: flex;
+
+        }
+
+        .sonu2 {
+            margin-left: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-bod bg-primary">
+        <div class="container-fluid">
+            <a class="navbar-brand text-body-emphasis" href="#" style="margin-left: 10px;">XUV<i
+                    class="fa-solid fa-person-walking-luggage"></i></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home(<i
+                                class="fa-solid fa-house"></i>)</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contect Us(<i class="fa-solid fa-people-arrows"></i>)</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Apply
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Visa(<i class="fa-solid fa-passport"></i>)</a></li>
+                            <li><a class="dropdown-item" href="#">Currency Exchange(<i
+                                        class="fa-solid fa-money-bill-transfer"></i>)</a></li>
+                            <li><a class="dropdown-item" href="#">International Driving Permit(<i
+                                        class="fa-solid fa-car-rear"></i>)</a></li>
+                            <li><a class="dropdown-item" href="#">Travel Insurance(<i
+                                        class="fa-solid fa-hand-holding-medical"></i>)</a></li>
+                            <li><a class="dropdown-item" href="#">Ticeket Cancellation & Refund(<i
+                                        class="fa-solid fa-repeat"></i>)</a></li>
+                            <li><a class="dropdown-item" href="#">SIM card & International Roming(<i
+                                        class="fa-solid fa-sim-card"></i>)</a></li>
+                            <li><a class="dropdown-item" href="#">Fast Track(<i class="fa-solid fa-truck-fast"></i>)</a>
+                            </li>
+
+
+
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Flight(<i
+                                        class="fa-solid fa-plane-departure"></i>)</a></li>
+                            <li><a class="dropdown-item" href="#">Bus(<i class="fa-solid fa-bus-simple"></i>)</a></li>
+                            <li><a class="dropdown-item" href="#">Train(<i class="fa-solid fa-train-tram"></i>)</a></li>
+                            <li><a class="dropdown-item" href="#">Yatch(<i class="fa-solid fa-ship"></i>)</a></li>
+                            <li><a class="dropdown-item" href="#">taxi(<i class="fa-solid fa-taxi"></i>)</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Blogs(<i class="fa-solid fa-video"></i>)</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search place" aria-label="Search" />
+                    <button class="btn btn-outline-success navbar-brand text-body-emphasis"
+                        type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+
+    <div class="row row-cols-1 row-cols-md-3 g-4" style="margin-top: 10px;">
+        <div class="col">
+            <div class="card h-100">
+                <img src="data:image/jpeg;base64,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"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title"><strong>EUROPE 4.5⭐</strong></h5>
+                    <p class="card-text">Europa Place" can refer to a few different locations or topics depending on
+                        context, most notably the luxury Hotel Europa Palace in Sanremo, Italy, or Plaça d'Europa, a
+                        major urban square and high-rise commercial district in L'Hospitalet de Llobregat, Barcelona,
+                        Spain.</p>
+                </div>
+                <div class="card-footer">
+                    <small class="text-body-secondary">Last updated 3 mins ago</small>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBlxN0KagEAZkUCdnTWgdjLAbVezKdCxSTUKSqCthhng&s=10"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title"><strong>ASIA 4.9⭐</strong></h5>
+                    <p class="card-text"> is the largest and most populous continent on Earth, spanning 48 countries
+                        across regions like East, South, and Southeast Asia. It features famous landmarks like the Taj
+                        Mahal in India, Mount Fuji in Japan, and Angkor Wat in Cambodia.
+                    </p>
+                </div>
+                <div class="card-footer">
+                    <small class="text-body-secondary">Last updated 3 mins ago</small>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBsqZPesK94-162GWtl2VJRX_FKipjXaQRrX_ROKmLgg&s"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title"><strong>AFRICA 4.0⭐</strong></h5>
+                    <p class="card-text">Africa is the second-largest continent on Earth, featuring 54 recognized
+                        countries, incredible wildlife, vast deserts, and rich history. Top destinations include the
+                        Serengeti in Tanzania, Victoria Falls between Zambia and Zimbabwe, and Cape Town in South
+                        Africa.</p>
+                </div>
+                <div class="card-footer">
+                    <small class="text-body-secondary">Last updated 3 mins ago</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-3 g-4" style="margin-top: 10px;">
+        <div class="col">
+            <div class="card h-100">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOqn30rBbxsha8356rNjTBECVO-95p4Xi7kB9Wqvz77A&s=10"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">NORTH AMERICA 4.6⭐</h5>
+                    <p class="card-text">North America features famous landmarks and diverse destinations, from the
+                        Grand Canyon and New York City in the United States to Banff National Park in Canada and ancient
+                        Chichen Itza in Mexico.</p>
+                </div>
+                <div class="card-footer">
+                    <small class="text-body-secondary">Last updated 3 mins ago</small>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1u8tbFo1pA9A-WxVLuGf6rO3K7ukxac11WaGcPiQPrw&s=10"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">SOUTH AMERICA 4.4⭐</h5>
+                    <p class="card-text">Top places to visit in South America include iconic wonders like Machu Picchu
+                        in Peru, the massive Iguazu Falls between Argentina and Brazil, Christ the Redeemer in Rio de
+                        Janeiro, Brazil, and the mirror-like salt flats of Salar de Uyuni in Bolivia.
+                    </p>
+                </div>
+                <div class="card-footer">
+                    <small class="text-body-secondary">Last updated 3 mins ago</small>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6rkkslIbshlp0CiI2W4pMnSVp5taIbZbP_F2oCruV4w&s=10"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">AUSTRALIA 4.6⭐</h5>
+                    <p class="card-text"> it is a massive island country and continent in the Southern Hemisphere. Its
+                        capital is Canberra, and its largest cities are Sydney and Melbourne. It features famous natural
+                        wonders like the Great Barrier Reef and the red rock Uluru.</p>
+                </div>
+                <div class="card-footer">
+                    <small class="text-body-secondary">Last updated 3 mins ago</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card-container">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr8D6-sp9ZLtZxnJkqHhdXavyEpW9aQIQBTa0sLBZF8g&s=10"
+            alt="Penguins" class="card-image">
+        <div class="text-overlay">
+            <h5>ANTARCTICA 4.9⭐</h5>
+            <p>Antarctica is the fifth-largest and southernmost continent on Earth, located entirely within the
+                Antarctic Circle</p>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="card text-center">
+        <div class="card-header">
+            <i class="fa-solid fa-person-walking-luggage"></i> XUV-TRAVEL<i
+                class="fa-solid fa-person-walking-luggage"></i>
+        </div>
+        <div class="card-body">
+            <h5 class="card-title">WWW.XUVTRAVEL.COM / PVT LTD.</h5>
+            <p class="card-text">We are always present for your help & support. please contect us</p>
+            <a href="#" class="btn btn-primary">Click here for help</a>
+        </div>
+        <div class="card-footer text-body-secondary">
+            since 5 years ago
+        </div>
+    </div>
+    <div class="container-sm">
+        <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=620&auto=format&fit=crop&q=60&ixlib=rb-4.1.0"
+                        class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1480497490787-505ec076689f?w=620&auto=format&fit=crop&q=60&ixlib=rb-4.1.0"
+                        class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=620&auto=format&fit=crop&q=60&ixlib=rb-4.1.0"
+                        class="d-block w-100" alt="...">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+    </div>
+
+
+    <div class="sonu">
+        <div class="body2">
+            <div class="login-card">
+                <h1>Member Login</h1><br>
+
+                <form action="#" method="post">
+                    <!-- email input -->
+                    <div class="input-group">
+                        <i class="fa-solid fa-envelope"></i>
+                        <input type="email" placeholder="Email ID" required>
+                    </div>
+
+                    <!-- password input -->
+                    <div class="input-group">
+                        <div class="input-group2"> <i class="fa-solid fa-key"></i></div>
+                        <input type="password" placeholder="password" required>
+                    </div>
+
+                    <!-- login btn -->
+                    <button type="submit" class="login-btn">Login</button>
+
+                    <!-- footer links -->
+                    <div class="footer-links">
+                        <label class="remember-me">
+                            <input type="checkbox">Remember me
+                        </label>
+                        <a href="#" class="forget-password">Forgetpassword?</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="sonu2">
+            <div style="display: flex;">
+                <h1>Hii,</h1>
+                <h5 style="margin-top: 19px; margin-left: 8px;">I hope you will be fine.</h5>
+            </div>
+            <strong style="margin-left: 68px;">If you wants to become a member of
+                <b> XUV-TRAVEL </b></strong><br><strong style="margin-left: 140px;">so you should login and get member
+                tag.</strong>
+            <br><br><br><br><br>
+            <div class="cole" style="display: flex; align-items: flex-start; gap: 5px;">
+                <span class="lable" style="font-weight: bold;white-space: nowrap;">Benefit of Login in XUV-TRAVEL [<i
+                        class="fa-solid fa-hand-holding-hand"></i>]</span>
+                <span class="text"
+                    style="list-style-type: none;  text-align: justify;margin-top: 10px; margin-left: 5px;">
+                    <li><b>➡️ 1. </b> Auto-Travel Guide (Aapka Personal Travel Guide)</li>
+                    <li><b>➡️ 2.</b> Secret Deals aur Member Pricing</li>
+                    <li><b>➡️ 3.</b> Itinerary Planner (Safar ka Pura Plan Ek Jagah)</li>
+                    <li><b>➡️ 4.</b> Instant Booking aur Easy Refunds</li>
+                    <li><b>➡️ 5.</b> Reward Points aur Free Upgrades</li>
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <div class="container2" style="display: flex; justify-content: space-around;">
+        <div> <b style="font-size: xx-large;"> <i class="fa-solid fa-person-walking-luggage"></b></i>
+            <b>XUV-TRAVEL</b><br>
+            <p>Duniya khoobsurat nazaron aur ansuni kahaniyon se bhari padi hai. <br> Hum yahan aapke har travel dream
+                ko
+                sach
+                karne aur aapke safar ko <br> aasan banane ke liye hain. Hamare sath judne ke liye aapka shukriya. <br>
+                Chaliye sath
+                milkar nayi jaghein dekhein, nayi yaadein banayein, aur <br> is duniya ko ek naye nazariye se jaanein.
+                <b>Born to
+                    explore, always.</b><br>
+
+                "Hamari website par aane ke liye aapka bohot-bohot dhanyawad.
+            </p>
+        </div>
+
+        <div>
+            <h4>Links</h4>
+
+            <a href="#" style="text-decoration: none;">Home</a><br>
+            <a href="#" style="text-decoration: none;">Contect us</a><br>
+            <a href="#" style="text-decoration: none;">Apply</a><br>
+            <a href="#" style="text-decoration: none;">Blogs</a>
+
+
+        </div>
+
+        <div>
+            <h4>Social media</h4>
+
+            <i class="fa-brands fa-square-instagram"></i> <a href="https://www.instagram.com/sonusoni90407?igsi=MXY3M2R6OHJ5eXo4Zg==" style="text-decoration: none;">Instagram</a><br>
+            <i class="fa-brands fa-square-whatsapp"></i> <a href="https://call.whatsapp.com/video/RLXwNqBudxPsOrlWGVXaYK" style="text-decoration: none;">Whatsapp</a><br>
+            <i class="fa-brands fa-telegram"></i><a href="#" style="text-decoration: none;">Telegram</a><br>
+            <i class="fa-brands fa-square-facebook"></i><a href="https://www.facebook.com/share/19DnYmwAyc/" style="text-decoration: none;">Facebook</a><br>
+
+        </div>
+
+        <div>
+            <h4>Apply</h4>
+
+            <i class="fa-solid fa-passport"></i><a href="https://www.visa.co.in/" style="text-decoration: none;">Visa</a><br>
+            <i class="fa-solid fa-money-bill-transfer"></i><a href="https://www.xe.com/currencyconverter/" style="text-decoration: none;">Currency Exchange</a><br>
+            <i class="fa-solid fa-car-rear"></i> <a href="#" style="text-decoration: none;">International Driving Permit </a><br>
+            <i class="fa-solid fa-hand-holding-medical"></i><a href="#" style="text-decoration: none;">Travel Insurance </a><br>
+            <i class="fa-solid fa-repeat"></i><a href="#" style="text-decoration: none;">Ticeket Cancellation & Refund </a><br>
+            <i class="fa-solid fa-sim-card"></i><a href="#" style="text-decoration:none;">SIM card & International Roming </a><br>
+            <i class="fa-solid fa-truck-fast"></i><a href="#" style="text-decoration: none;">Fast Track </a><br>
+            <i class="fa-solid fa-bus-simple"></i><a href="#" style="text-decoration: none;">Bus </a><br>
+            <i class="fa-solid fa-train-tram"></i><a href="#" style="text-decoration: none;">Train </a><br>
+            <i class="fa-solid fa-ship"></i><a href="#" style="text-decoration: none;">Yatch </a><br>
+            <i class="fa-solid fa-taxi"></i><a href="#" style="text-decoration: none;">taxi </a><br>
+
+        </div>
+
+        <div>
+            <h4>Community</h4>
+            we are always whith you. if you face any problem <br>just like login,for apply anything so you can contect
+            <br> us by this given details <br><br>
+            <strong>Num :</strong>+90(9335204012), +90(9040733427) <br>
+            <strong>G mail :</strong>anujbarma833@gmail.com
+
+        </div>
+
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
